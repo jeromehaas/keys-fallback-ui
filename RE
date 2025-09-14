@@ -1,0 +1,3 @@
+ # Keys Fallback UI
+
+This repo holds a simple frontend which can be exported to a tiny html file which can be appended to your physical keylock. If you loose your keys, the finder can find your mobile number there.

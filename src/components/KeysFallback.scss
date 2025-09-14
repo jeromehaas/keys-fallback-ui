@@ -1,0 +1,111 @@
+.keys-fallback {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  padding-top: -80px;
+
+  .keys-fallback__language-switcher {
+    position: absolute;
+    top: -80px;
+    right: 32px;
+    min-width: 160px;
+    z-index: 100;
+  }
+
+  .keys-fallback__current-language {
+    display: flex;
+    padding: 12px 24px;
+    justify-content: flex-start;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.10) 0px 5px 15px 0px;
+    margin-bottom: 8px;
+    background-color: white;
+  }
+
+  .keys-fallback__current-language-icon {
+    margin-right: 12px;
+    color: rgba(0, 0, 0, 0.4)
+  }
+
+  .keys-fallback__other-languages {
+    box-shadow: rgba(0, 0, 0, 0.10) 0px 5px 15px 0px;
+    background-color: white;
+  }
+
+  .keys-fallback__other-language-label {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 12px 24px;
+  }
+
+  .keys-fallback__container {
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 40px;
+  }
+
+  .keys-fallback__heading {
+    margin-bottom: 8px;
+
+    .keys-fallback__heading--animated-word {
+      background: linear-gradient(to left, #ff5770, #e4428d, #c42da8, #9e16c3, #6501de, #9e16c3, #c42da8, #e4428d, #ff5770);
+      background-size: 200% 200%;
+      animation: glow 3s linear infinite;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+
+  }
+
+  .keys-fallback__text {
+    margin-bottom: 24px;
+  }
+
+  .keys-fallback__button {
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 12px 24px;
+    flex: 0 1 auto;
+    background: var(--color--white);
+    padding: 16px 24px;
+    position: relative;
+    border-radius: 4px;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, .01);
+
+    &::after {
+      position: absolute;
+      content: "";
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: -1;
+      height: 100%;
+      width: 100%;
+      transform: scale(1) translateZ(0);
+      filter: blur(8px);
+      background: linear-gradient(to left, #ff5770, #e4428d, #c42da8, #9e16c3, #6501de, #9e16c3, #c42da8, #e4428d, #ff5770);
+      background-size: 200% 200%;
+      animation: glow 3s linear infinite;
+    }
+
+  }
+
+  .keys-fallback__button-icon {
+    margin-right: 12px;
+    width: 24px;
+    color: var((--color--black));
+  }
+
+  .keys-fallback__button-label {
+    letter-spacing: 2px;
+  }
+
+}
+
+

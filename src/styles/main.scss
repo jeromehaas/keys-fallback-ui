@@ -1,0 +1,16 @@
+// CONFIGS
+@use './configs/reset.scss';
+@use './configs/fonts.scss';
+@use './configs/variables.scss';
+@use './configs/typography.scss';
+@use './configs/keyframes.scss';
+@use './configs/cursors.scss';
+@use './configs/highlight.scss';
+@use './configs/animations.scss';
+
+// COMPONENTS
+@use '../components/KeysFallback.scss';
+
+// PACKAGES
+@import '@material-design-icons/font/index.css';
+@import '@material-design-icons/font/outlined.css';

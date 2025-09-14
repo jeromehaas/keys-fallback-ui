@@ -1,0 +1,13 @@
+.animation--fade-in {
+  display: block;
+  position: relative;
+  opacity: 0;
+  top: 32px;
+}
+
+.animation--fade-in-revert {
+  display: block;
+  position: relative;
+  opacity: 0;
+  top: -80px;
+}

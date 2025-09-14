@@ -1,0 +1,47 @@
+ h1, h2, h3, p, li, a, button, td, {
+  font-family: Outfit;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+ .heading {
+   font-weight: 500;
+   line-height: 1.5;
+ }
+
+ .heading--h1, h1 {
+   font-size: 40px;
+ }
+
+ .heading--h2, h2 {
+   font-size: 32px;
+ }
+
+ .heading--h3, h3 {
+   font-size: 24px;
+ }
+
+ .paragraph, p {
+   font-size: 24px;
+   font-weight: 200;
+   line-height: 1.5;
+ }
+
+ .paragraph--small {
+   font-size: 14px;
+ }
+
+//.material-symbols-outlined {
+//  font-family: 'Material Symbols Outlined';
+//  font-weight: normal;
+//  font-style: normal;
+//  font-size: 24px; /* Adjust size as needed */
+//  display: inline-block;
+//  line-height: 1;
+//  letter-spacing: normal;
+//  text-transform: none;
+//  white-space: nowrap;
+//  word-wrap: normal;
+//  direction: ltr;
+//  -webkit-font-smoothing: antialiased;
+//}

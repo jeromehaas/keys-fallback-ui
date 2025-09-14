@@ -1,0 +1,16 @@
+html {
+	cursor: url("/assets/cursors/default.svg") 4 2, auto;
+	scroll-behavior: smooth;
+}
+
+p, header, h1, h2, h3, h4, h5, small, span {
+	cursor: url("/assets/cursors/text.svg") 4 2, auto;
+}
+
+a, a p, a h1, a h2, a h3{
+	cursor: url("/assets/cursors/link.svg") 4 2, auto;
+}
+
+.cursor--pointer, .cursor--pointer > * {
+	cursor: url("/assets/cursors/link.svg") 4 2, auto;
+}
